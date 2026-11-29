@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       hyperframes:
-        specifier: ^0.9.52
-        version: 0.9.52
+        specifier: ^0.9.104
+        version: 0.9.104
 
 packages:
 
@@ -473,8 +473,8 @@ packages:
     resolution: {integrity: sha512-H9q/E1XizaWstJxUW881dmLxEj+t/TrGGnyxINkm4+sK0qUwsMtFdo2BWI9Vs3cIS19MU6b6iCijoUoEf4f3DA==}
     engines: {node: '>=16.9.0'}
 
-  hyperframes@0.9.52:
-    resolution: {integrity: sha512-TGfCsrgUhsKQj7kVXBBi1t4mO2pK9niU6Cu3UHO5HLhuUCQzTWElSSUmu38Z2FXaMt7tllOw/lBX12w/1OdOuw==}
+  hyperframes@0.9.104:
+    resolution: {integrity: sha512-aXmKtFJiM1JhCssPDllP+loq5t5Y6EhJO+ovxXUzWA/yNIm9KKbm8z/XJ33nMvlo989X81J/Z2FP0CXmKcmozg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -954,7 +954,7 @@ snapshots:
 
   hono@4.13.18: {}
 
-  hyperframes@0.9.52:
+  hyperframes@0.9.104:
     dependencies:
       '@hono/node-server': 2.1.8(hono@4.13.18)
       '@puppeteer/browsers': 3.2.7(yauzl@3.4.0)

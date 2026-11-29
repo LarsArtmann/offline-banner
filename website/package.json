@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",
-    "@astrojs/starlight": "^0.43.1",
+    "@astrojs/starlight": "^0.43.2",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
     "astro-og-canvas": "^0.13.3",
@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "html-validate": "^11.22.1",
+    "html-validate": "^11.23.0",
     "typescript": "^6.0.3"
   },
   "overrides": {
